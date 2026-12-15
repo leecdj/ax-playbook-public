@@ -147,4 +147,4 @@ See [`docs/decisions.md`](docs/decisions.md): eight decisions from the records, 
 
 ## License
 
-No license file yet: all rights reserved until one is added.
+MIT. See [LICENSE](LICENSE).
