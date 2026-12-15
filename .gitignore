@@ -1,0 +1,42 @@
+# Client folders are created per client and never committed here
+clients/
+
+# Client originals, recordings and large binaries
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.srt
+*.vtt
+*.hwp
+*.hwpx
+*.xls
+*.xlsx
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Secrets
+.env
+.env.*
+
+# Local leftovers
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+_build/
+
+# Made-up example transcript used by the ax-meeting tests
+!skills/ax-meeting/examples/**/*.srt

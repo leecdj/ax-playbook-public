@@ -1,0 +1,22 @@
+{
+  "title": "예시 결정표",
+  "intro": "두 가지를 정합니다. 초록 테두리가 추천입니다.",
+  "handoff": "다 고르셨으면 '골랐어' 한 마디.",
+  "decisions": [
+    {
+      "id": "D1",
+      "question": "점심을 어디서 먹을까",
+      "why": "12시가 되면 줄이 길어진다.",
+      "deadline": "11:40 까지",
+      "options": [
+        { "key": "A", "label": "구내식당", "summary": "가깝고 빠르다", "example": "11:45 내려가면 11:55 에 앉는다.",
+          "effects": { "time": { "n": 1, "text": "20분" }, "score": { "n": 2, "text": "보통" }, "risk": { "n": 1, "text": "메뉴 운" }, "undo": { "n": 3, "text": "내일 바꾸면 됨" } },
+          "risk": "메뉴가 별로일 수 있다", "recommended": true, "reason": "오후 회의가 1시라서" },
+        { "key": "B", "label": "밖에서", "summary": "맛은 좋지만 왕복 30분", "example": "12시에 나가면 1시 회의에 빠듯하다.",
+          "effects": { "time": { "n": 3, "text": "1시간" }, "score": { "n": 3, "text": "만족" }, "risk": { "n": 2, "text": "지각" }, "undo": { "n": 3, "text": "" } },
+          "risk": "회의 지각" }
+      ],
+      "after": ["조수가 자리를 잡아둔다", "결정과 이유를 기록한다"]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+ "updated": "(채운 날짜와 시각)",
+ "sources_note": "뼈대. 사전 조사·전사로 채운다.",
+ "people": [
+  {
+   "name": "대표",
+   "role": "(맡은 일: 사전 조사로 채우기)",
+   "channel": "대면",
+   "status": "대화중",
+   "via": null,
+   "knows": ""
+  },
+  {
+   "name": "실무 책임자",
+   "role": "(맡은 일: 사전 조사로 채우기)",
+   "channel": "대면",
+   "status": "대화중",
+   "via": "대표",
+   "knows": ""
+  }
+ ],
+ "topics": [
+  {
+   "id": "flow",
+   "name": "현재 업무 흐름",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "대표",
+     "priority": 1
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "people",
+   "name": "사람·부서·소개 경로",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "실무 책임자",
+     "priority": 2
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "contact",
+   "name": "고객(발주처) 접점",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "대표",
+     "priority": 3
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "data",
+   "name": "데이터·기록",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "실무 책임자",
+     "priority": 4
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "tools",
+   "name": "쓰는 도구·PC 환경",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "대표",
+     "priority": 5
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "pain",
+   "name": "아픈 곳",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "실무 책임자",
+     "priority": 6
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "authority",
+   "name": "권한·결정선",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "대표",
+     "priority": 7
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "forbidden",
+   "name": "금지선",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "실무 책임자",
+     "priority": 8
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "security",
+   "name": "보안·자료 반출",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "대표",
+     "priority": 9
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "ai_now",
+   "name": "지금 AI 사용·기대",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "실무 책임자",
+     "priority": 10
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "success",
+   "name": "성공 기준",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "대표",
+     "priority": 11
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "budget",
+   "name": "예산·일정",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "실무 책임자",
+     "priority": 12
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "failure",
+   "name": "틀리거나 사람이 없을 때",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "대표",
+     "priority": 13
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "id": "open",
+   "name": "빠진 것(마무리)",
+   "status": "비어있음",
+   "judge_types": [],
+   "tcs": [],
+   "known": [],
+   "gaps": [
+    {
+     "question": "(사전 조사로 채우기)",
+     "ask": "실무 책임자",
+     "priority": 14
+    }
+   ],
+   "conflicts": []
+  }
+ ]
+}
