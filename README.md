@@ -10,7 +10,7 @@ I wrote it between October and November 2026 while taking on my first clients. S
 
 ## Structure
 
-Each client gets a copy of `templates/client/`. Each stage folder holds one contract (`CONTEXT.md`): what to read, what not to load, the steps, what to produce, and how it is checked. Skills plug into the stages that call them.
+Each client gets a copy of `templates/client/`. Each stage folder holds three things: a contract (`CONTEXT.md`: what to read, what not to load, the steps, what to produce, and how it is checked), a check file (`check.md`) whose first line is the stage's verdict (`pass: …` or `fail: …`, written by the person or check that signed off), and an `output/` folder the next stage reads. Skills plug into the stages that call them.
 
 ```mermaid
 flowchart LR
@@ -54,7 +54,7 @@ flowchart LR
 
 | Folder | What is in it |
 |---|---|
-| [`templates/client/`](templates/client) | The client template: a record card (`CONTEXT.md`), nine stage contracts, a decision log, a backlog with a fixed header, and folders for meetings and reports |
+| [`templates/client/`](templates/client) | The client template: a record card (`CONTEXT.md`), nine stage folders (contract, `check.md`, `output/`), a decision log, a backlog with a fixed header, and folders for meetings and reports |
 | [`rules/`](rules) | Seven rules every stage follows: client data, protecting originals, "unknown" over guesses, client-facing writing, human checks, manager and worker sessions, where to write things down |
 | [`skills/`](skills) | 11 Claude Code skills ([list](skills/README.md)) |
 | [`playbook/`](playbook) | Methods tried once or twice, and a ledger of mistakes with the place each lesson now lives |
